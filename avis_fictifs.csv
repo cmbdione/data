@@ -1,0 +1,421 @@
+id,date,avis,sentiment,aspect,note,mixte
+0,2025-10-04,"Quelle arnaque, le délai d'activation est une catastrophe.",négatif,livraison,1,False
+1,2025-02-01,"Jërëjëf pour le retrait en agence, très bon travail.",positif,livraison,5,False
+2,2025-08-16,Les tarifs ne sont pas mauvais du tout.,positif,prix,4,False
+3,2025-04-03,Les conseillers ne sont pas mauvais du tout !,positif,service,5,False
+4,2025-07-19,Je suis très déçu des conseillers ! Mais le prix du forfait s'est beaucoup amélioré.,négatif,service,1,True
+5,2025-02-02,Je suis tré déçu du support téléphonique. Personne ne répond.,négatif,service,1,False
+6,2025-05-07,La livraison de la carte SIM s'est beaucoup améliorée.,positif,livraison,4,False
+7,2025-02-05,"Le délai d'activation est correct, sans plus.",neutre,livraison,3,False
+8,2025-05-15,"Bravo pour le délai d'activation, vraiment au top. Je continue avec vous.",positif,livraison,4,False
+9,2025-09-18,Je ne recommande pas la livraison de la carte SIM. Je vais résilier mon abonnement.,négatif,livraison,2,False
+10,2025-03-23,"L'application SahelCom est correcte, sans plus.",neutre,application,3,False
+11,2025-02-07,Le délai d'activation est inacceptable. Mais le prix des données n'est pas mauvais du tout.,négatif,livraison,2,True
+12,2025-05-15,Les conseillers se sont beaucoup améliorés. Bonne continuation.,positif,service,5,False
+13,2025-01-20,Le retrait en agence ne fonctionne pas depuis trois jours.,négatif,livraison,1,False
+14,2025-08-26,Le support téléphonique ne fonctionne pas depuis trois jours ! C'est la troisième fois.,négatif,service,1,False
+15,2025-07-20,L'application mobile s'est beaucoup améliorée ! Continuez ainsi.,positif,application,4,False
+16,2025-11-03,La couverture s'est beaucoup améliorée !,positif,réseau,5,False
+17,2025-03-06,La livraison de la carte SIM s'est beaucoup améliorée. Mais le portail en ligne est nul.,positif,livraison,5,True
+18,2025-10-07,"J'utilise SahelCom depuis deux mois, et l'application mobile est correcte.",neutre,application,3,False
+19,2025-12-27,Je suis tré satisfait d'accueil en boutique.,positif,service,4,False
+20,2025-07-11,Je ne recommande pas l'accueil en boutique.,négatif,service,1,False
+21,2025-06-07,"Génial, la livraison de la carte SIM ne fonctionne plus depuis hier... bravo !",négatif,livraison,1,False
+22,2025-06-06,"Jërëjëf pour le prix du forfait, très bon travail. Bonne continuation.",positif,prix,5,False
+23,2025-12-06,Le retrait en agence est lent.,négatif,livraison,2,False
+24,2025-01-18,"L'internet mobile marche parfois, parfois non.",neutre,réseau,3,False
+25,2025-08-23,"J'utilise SahelCom depuis deux mois, et les conseillers sont corrects.",neutre,service,3,False
+26,2025-05-03,"Bravo pour l'application mobile, vraiment au top.",positif,application,4,False
+27,2025-09-05,Le portail en ligne s'est beaucoup amélioré ! Merci !,positif,application,5,False
+28,2025-10-15,"Le retrait en agence marche parfois, parfois non.",neutre,livraison,3,False
+29,2025-11-20,Je suis très satisfait du retrait en agence.,positif,livraison,4,False
+30,2025-08-01,"J'utilise SahelCom depuis deux mois, et le retrait en agence est correct.",neutre,livraison,3,False
+31,2025-02-14,Je suis très déçu d'application SahelCom. Mais le délai d'activation s'est beaucoup amélioré.,négatif,application,2,True
+32,2025-08-04,Le prix des données n'est pas mauvais du tout. Merci ! Mais l'accueil en boutique est nul.,positif,prix,5,True
+33,2025-08-21,Le retrait en agence est lent ! Mais l'application SahelCom n'est pas mauvaise du tout.,négatif,livraison,2,True
+34,2025-12-07,Le retrait en agence n'est pas mauvais du tout ! Bonne continuation.,positif,livraison,4,False
+35,2025-09-07,"Jërëjëf pour les tarifs, très bon travail.",positif,prix,5,False
+36,2025-07-01,"Le réseau n'est pas satisfaisant. C'est la troisième fois. Mais Jërëjëf pour l'application SahelCom, très bon travail.",négatif,réseau,2,True
+37,2025-02-02,Le délai d'activation ne fonctionne pas depuis trois jours. Je vais résilier mon abonnement.,négatif,livraison,2,False
+38,2025-10-06,"Génial, le réseau ne fonctionne plus depuis hier... bravo !",négatif,réseau,1,False
+39,2025-11-21,Je suis tré satisfait des conseillers. Merci !,positif,service,5,False
+40,2025-06-11,"Honte à vous pour le retrait en agence, vraiment nul ! Très mécontent.",négatif,livraison,2,False
+41,2025-12-20,L'application mobile s'est beaucoup améliorée. Bonne continuation.,positif,application,4,False
+42,2025-08-23,Je suis très satisfait du support téléphonique.,positif,service,4,False
+43,2025-10-21,Je n'ai pas d'avis tranché sur le réseau.,neutre,réseau,3,False
+44,2025-08-26,"Bravo pour le support téléphonique, vraiment au top.",positif,service,5,False
+45,2025-07-16,L'internet mobile ne fonctionne pas depuis trois jours.,négatif,réseau,1,False
+46,2025-09-01,"Honte à vous pour le délai d'activation, vraiment nul.",négatif,livraison,1,False
+47,2025-12-08,Je ne recommande pas le prix des données. Personne ne répond. Mais je suis très satisfait d'application mobile.,négatif,prix,2,True
+48,2025-07-04,Je suis très satisfait d'application mobile. Continuez ainsi.,positif,application,5,False
+49,2025-12-10,Le portail en ligne n'est pas mauvais du tout.,positif,application,5,False
+50,2025-08-21,La couverture n'est pas mauvaise du tout.,positif,réseau,5,False
+51,2025-07-03,"Génial, les tarifs ne fonctionnent plus depuis hier... bravo !",négatif,prix,2,False
+52,2025-10-15,Le coût des appels s'est beaucoup amélioré. Bonne continuation.,positif,prix,5,False
+53,2025-09-06,Les conseillers ne fonctionnent pas depuis trois jours.,négatif,service,2,False
+54,2025-01-10,"Bravo pour l'internet mobile, vraiment au top. Continuez ainsi.",positif,réseau,4,False
+55,2025-05-15,"Honte à vous pour les conseillers, vraiment nul. C'est la troisième fois.",négatif,service,2,False
+56,2025-12-17,Je n'ai pas d'avis tranché sur les conseillers !,neutre,service,3,False
+57,2025-05-05,"Bravo pour le service client, vraiment au top.",positif,service,5,False
+58,2025-08-26,"Bravo pour l'internet mobile, vraiment au top ! Merci !",positif,réseau,5,False
+59,2025-03-24,"Honte à vous pour le servic client, vrémen nul.",négatif,service,1,False
+60,2025-02-16,Le prix des données n'est pas mauvais du tout.,positif,prix,5,False
+61,2025-02-15,La livraison de la carte SIM s'est beaucoup améliorée !,positif,livraison,5,False
+62,2025-09-11,Le service client est parfait !,positif,service,4,False
+63,2025-07-19,Le support téléphonique est décevant. Je vais résilier mon abonnement.,négatif,service,1,False
+64,2025-04-06,"Bravo pour les tarifs, vraiment au top. Continuez ainsi.",positif,prix,5,False
+65,2025-07-08,Le délai d'activation est décevant !,négatif,livraison,1,False
+66,2025-11-28,Le prix des données n'est pa mauvais du tout !,positif,prix,5,False
+67,2025-02-24,Le prix des données ne fonctionne pas depuis trois jours.,négatif,prix,1,False
+68,2025-04-23,La connexion ne fonctionne pas depuis trois jours.,négatif,réseau,1,False
+69,2025-06-22,"L'application mobile marche parfois, parfois non.",neutre,application,3,False
+70,2025-07-15,Le délai d'activation n'est pas mauvais du tout.,positif,livraison,5,False
+71,2025-11-23,La connexion est parfaite.,positif,réseau,5,False
+72,2025-02-21,La livraison de la carte SIM s'est beaucoup améliorée !,positif,livraison,5,False
+73,2025-09-11,Je suis très déçu des conseillers. Très mécontent.,négatif,service,1,False
+74,2025-08-03,Je suis très satisfait du prix du forfait.,positif,prix,4,False
+75,2025-02-23,L'internet mobile s'est beaucoup amélioré ! Continuez ainsi.,positif,réseau,5,False
+76,2025-03-10,"Génial, le portail en ligne ne fonctionne plus depuis hier... bravo !",négatif,application,1,False
+77,2025-11-18,L'application mobile n'est pas mauvaise du tout. Merci !,positif,application,4,False
+78,2025-12-21,La livraison de la carte SIM n'est pas satisfaisante !,négatif,livraison,1,False
+79,2025-07-04,"Quelle arnaque, les tarifs sont une catastrophe.",négatif,prix,2,False
+80,2025-10-20,Le retrait en agence n'est pas mauvais du tout.,positif,livraison,4,False
+81,2025-03-18,"La couverture marche parfois, parfois non !",neutre,réseau,3,False
+82,2025-10-06,"Bravo pour les tarifs, vraiment au top !",positif,prix,4,False
+83,2025-08-02,Je suis très déçu du prix des données. Je vais résilier mon abonnement.,négatif,prix,2,False
+84,2025-09-16,Je suis très déçu du portail en ligne.,négatif,application,2,False
+85,2025-05-02,Je suis très déçu d'application mobile !,négatif,application,2,False
+86,2025-02-15,Je ne recommande pas l'application SahelCom.,négatif,application,2,False
+87,2025-12-03,"L'internet mobile marche parfois, parfois non.",neutre,réseau,3,False
+88,2025-10-04,Le délai d'activation n'est pas mauvais du tout ! Continuez ainsi.,positif,livraison,5,False
+89,2025-06-17,La couverture est comme chez les autres opérateurs !,neutre,réseau,3,False
+90,2025-12-16,La livraison de la carte SIM est fiable.,positif,livraison,4,False
+91,2025-12-07,"Bravo pour la connexion, vraiment au top !",positif,réseau,5,False
+92,2025-09-25,"Bravo pour le réseau, vraiment au top ! Bonne continuation.",positif,réseau,5,False
+93,2025-10-17,Le coût des appels est rapide.,positif,prix,4,False
+94,2025-01-19,L'accueil en boutique n'est pa satisfaisant. Mais l'internet mobile n'est pa mauvais du tout.,négatif,service,2,True
+95,2025-03-05,Je suis très satisfait de la livraison de la carte SIM.,positif,livraison,4,False
+96,2025-07-28,"Génial, le délai d'activation ne fonctionne plus depuis hier... bravo !",négatif,livraison,2,False
+97,2025-06-25,Je n'ai pas d'avis tranché sur la livraison de la carte SIM !,neutre,livraison,3,False
+98,2025-12-02,"Quelle arnaque, le coût des appels est une catastrophe.",négatif,prix,1,False
+99,2025-09-28,Le coût des appels est comme chez les autres opérateurs.,neutre,prix,3,False
+100,2025-10-25,Les tarifs ne sont pas mauvais du tout. Merci !,positif,prix,5,False
+101,2025-12-05,"La livraison de la carte SIM s'est beaucoup améliorée. Continuez ainsi. Mais honte à vous pour le portail en ligne, vraiment nul.",positif,livraison,5,True
+102,2025-02-13,Je n'ai pas d'avis tranché sur le prix des données !,neutre,prix,3,False
+103,2025-05-20,Le réseau n'est pa satisfaisant. Je vais résilier mon abonnement.,négatif,réseau,1,False
+104,2025-11-27,Le retrait en agence est fiable.,positif,livraison,4,False
+105,2025-10-16,La connexion s'est beaucoup améliorée. Je continue avec vous.,positif,réseau,5,False
+106,2025-12-20,Le prix des données est comme chez les autres opérateurs.,neutre,prix,3,False
+107,2025-12-12,Les conseillers ne sont pas mauvais du tout !,positif,service,4,False
+108,2025-11-22,"Honte à vous pour le réseau, vraiment nul !",négatif,réseau,1,False
+109,2025-07-18,Le prix des données est rapide. Mais je ne recommande pas le portail en ligne.,positif,prix,5,True
+110,2025-06-04,L'application mobile n'est pa satisfaisante !,négatif,application,1,False
+111,2025-09-22,Les tarifs sont excellents ! Mais je suis très déçu d'application SahelCom.,positif,prix,4,True
+112,2025-09-08,Le service client s'est beaucoup amélioré.,positif,service,4,False
+113,2025-06-09,"Jërëjëf pour le coût des appels, très bon travail !",positif,prix,5,False
+114,2025-04-24,L'internet mobile est fiable !,positif,réseau,5,False
+115,2025-06-20,"Bravo pour la couverture, vraiment au top !",positif,réseau,5,False
+116,2025-06-15,"Jërëjëf pour le prix du forfait, tré bon travail.",positif,prix,5,False
+117,2025-07-18,"Bravo pour le coût des appels, vraiment au top. Mais le support téléphonique n'est pas satisfaisant.",positif,prix,5,True
+118,2025-04-04,L'application SahelCom n'est pas mauvaise du tout.,positif,application,4,False
+119,2025-09-26,"Le prix des données marche parfois, parfois non.",neutre,prix,3,False
+120,2025-12-24,"Jërëjëf pour le support téléphonique, très bon travail.",positif,service,4,False
+121,2025-08-14,"La couverture est correcte, sans plus !",neutre,réseau,3,False
+122,2025-04-11,"Jërëjëf pour l'application SahelCom, très bon travail !",positif,application,4,False
+123,2025-02-13,"Le délai d'activation marche parfois, parfois non !",neutre,livraison,3,False
+124,2025-06-21,Le prix du forfait s'est beaucoup amélioré.,positif,prix,5,False
+125,2025-10-13,Je suis très satisfait du prix du forfait ! Merci !,positif,prix,5,False
+126,2025-03-24,"J'utilise SahelCom depuis deux mois, et l'application mobile est correcte.",neutre,application,3,False
+127,2025-12-09,Le délai d'activation n'est pas satisfaisant.,négatif,livraison,1,False
+128,2025-05-09,"Bravo pour le service client, vraiment au top. Continuez ainsi.",positif,service,5,False
+129,2025-05-02,"Jërëjëf pour la couverture, très bon travail. Continuez ainsi.",positif,réseau,5,False
+130,2025-03-10,"L'application SahelCom est correcte, sans plus.",neutre,application,3,False
+131,2025-01-15,La connexion est lente.,négatif,réseau,1,False
+132,2025-10-25,Le service client n'est pas mauvais du tout. Continuez ainsi.,positif,service,4,False
+133,2025-12-21,Le portail en ligne est catastrophique. Personne ne répond.,négatif,application,1,False
+134,2025-02-10,"Jërëjëf pour le service client, très bon travail. Bonne continuation.",positif,service,5,False
+135,2025-12-07,Je suis très satisfait de la connexion. Merci ! Mais je suis très déçu du prix des données.,positif,réseau,4,True
+136,2025-09-06,La livraison de la carte SIM n'est pas mauvaise du tout !,positif,livraison,5,False
+137,2025-05-15,"Honte à vous pour l'accueil en boutique, vrémen nul. Personne ne répond.",négatif,service,2,False
+138,2025-06-08,Je suis très déçu de la livraison de la carte SIM !,négatif,livraison,2,False
+139,2025-07-09,"Quelle arnaque, le réseau est une catastrophe.",négatif,réseau,2,False
+140,2025-03-21,L'application SahelCom s'est beaucoup améliorée.,positif,application,4,False
+141,2025-07-28,Le délai d'activation est catastrophique. C'est la troisième fois.,négatif,livraison,1,False
+142,2025-10-25,Je suis très déçu du prix du forfait.,négatif,prix,1,False
+143,2025-06-20,Le coût des appels ne fonctionne pas depuis trois jours. C'est la troisième fois.,négatif,prix,1,False
+144,2025-11-24,"Le délai d'activation est passable, ni bon ni mauvais.",neutre,livraison,3,False
+145,2025-04-25,Le portail en ligne est nul.,négatif,application,1,False
+146,2025-12-23,L'application mobile ne fonctionne pas depuis trois jours. C'est la troisième fois.,négatif,application,2,False
+147,2025-07-17,Les conseillers ne sont pas satisfaisants.,négatif,service,1,False
+148,2025-03-16,L'application mobile s'est beaucoup améliorée. Bonne continuation.,positif,application,5,False
+149,2025-05-23,"Quelle arnaque, la livraison de la carte SIM est une catastrophe. C'est la troisième fois.",négatif,livraison,2,False
+150,2025-10-28,"Honte à vous pour l'internet mobile, vraiment nul.",négatif,réseau,1,False
+151,2025-06-15,"L'internet mobile n'est pas satisfaisant. C'est la troisième fois. Mais Jërëjëf pour l'application mobile, très bon travail.",négatif,réseau,1,True
+152,2025-08-02,La livraison de la carte SIM n'est pas satisfaisante !,négatif,livraison,1,False
+153,2025-09-09,"Quelle arnaque, les tarifs sont une catastrophe. Personne ne répond. Mais je suis très satisfait du réseau.",négatif,prix,2,True
+154,2025-06-18,"Génial, la couverture ne fonctionne plus depuis hier... bravo !",négatif,réseau,1,False
+155,2025-04-19,Je suis très déçu de la couverture. Très mécontent.,négatif,réseau,1,False
+156,2025-02-19,Je suis tré satisfait du prix des données.,positif,prix,5,False
+157,2025-06-10,Je suis tré déçu du retrait en agence. Je vais résilier mon abonnement.,négatif,livraison,2,False
+158,2025-04-07,"Bravo pour l'internet mobile, vraiment au top !",positif,réseau,5,False
+159,2025-12-04,Le portail en ligne s'est beaucoup amélioré.,positif,application,5,False
+160,2025-06-02,Je suis très satisfait du délai d'activation.,positif,livraison,5,False
+161,2025-07-08,"Génial, le délai d'activation ne fonctionne plus depuis hier... bravo !",négatif,livraison,2,False
+162,2025-06-10,Je ne recommande pas la couverture. C'est la troisième fois.,négatif,réseau,2,False
+163,2025-04-09,La couverture ne fonctionne pa depuis trois jours.,négatif,réseau,2,False
+164,2025-04-02,"J'utilise SahelCom depuis deux mois, et l'application mobile est correcte.",neutre,application,3,False
+165,2025-02-11,"Le support téléphonique est correct, sans plus !",neutre,service,3,False
+166,2025-02-25,"Jërëjëf pour le prix du forfait, tré bon travail. Merci !",positif,prix,5,False
+167,2025-10-23,"Honte à vous pour l'internet mobile, vraiment nul !",négatif,réseau,2,False
+168,2025-06-02,Je suis tré satisfait du servic client. Je continue avec vous.,positif,service,5,False
+169,2025-02-19,Le portail en ligne s'est beaucoup amélioré.,positif,application,5,False
+170,2025-05-19,Le coût des appels s'est beaucoup amélioré.,positif,prix,4,False
+171,2025-11-26,Je suis très déçu du portail en ligne. C'est la troisième fois.,négatif,application,1,False
+172,2025-03-25,Le prix des données n'est pas mauvais du tout. Continuez ainsi.,positif,prix,5,False
+173,2025-09-26,La livraison de la carte SIM est nulle.,négatif,livraison,1,False
+174,2025-03-12,Je suis très satisfait des tarifs !,positif,prix,5,False
+175,2025-04-03,Le support téléphonique est rapide. Bonne continuation.,positif,service,5,False
+176,2025-09-18,L'accueil en boutique s'est beaucoup amélioré.,positif,service,5,False
+177,2025-06-22,"Le support téléphonique est correct, sans plus.",neutre,service,3,False
+178,2025-05-01,"Honte à vous pour le délai d'activation, vraiment nul ! Très mécontent.",négatif,livraison,2,False
+179,2025-02-14,"J'utilise SahelCom depuis deux mois, et le coût des appels est correct.",neutre,prix,3,False
+180,2025-08-07,"Le retrait en agence est correct, sans plus.",neutre,livraison,3,False
+181,2025-08-05,Je suis très déçu d'application mobile. Très mécontent.,négatif,application,1,False
+182,2025-03-25,Je n'ai pas d'avis tranché sur l'internet mobile !,neutre,réseau,3,False
+183,2025-02-06,"Le réseau est correct, sans plus.",neutre,réseau,3,False
+184,2025-05-12,Je suis très déçu du retrait en agence. Je vais résilier mon abonnement.,négatif,livraison,1,False
+185,2025-06-08,"Le coût des appels est correct, sans plus.",neutre,prix,3,False
+186,2025-04-17,Le coût des appels s'est beaucoup amélioré.,positif,prix,5,False
+187,2025-07-03,"Génial, la connexion ne fonctionne plus depuis hier... bravo !",négatif,réseau,2,False
+188,2025-03-26,Le prix du forfait s'est beaucoup amélioré. Bonne continuation. Mais l'internet mobile ne fonctionne pas depuis trois jours.,positif,prix,4,True
+189,2025-01-03,"Le retrait en agence marche parfois, parfois non.",neutre,livraison,3,False
+190,2025-09-02,Les tarifs se sont beaucoup améliorés !,positif,prix,4,False
+191,2025-09-22,"Bravo pour le prix des données, vraiment au top. Bonne continuation.",positif,prix,4,False
+192,2025-12-03,"Bravo pour le prix du forfait, vraiment au top.",positif,prix,5,False
+193,2025-06-02,"Je suis très satisfait d'accueil en boutique ! Mais quelle arnaque, le retrait en agence est une catastrophe.",positif,service,4,True
+194,2025-09-07,Je n'ai pas d'avis tranché sur l'internet mobile.,neutre,réseau,3,False
+195,2025-05-16,"Jërëjëf pour l'application SahelCom, très bon travail. Bonne continuation. Mais honte à vous pour le service client, vraiment nul.",positif,application,5,True
+196,2025-05-16,Le coût des appels ne fonctionne pas depuis trois jours !,négatif,prix,2,False
+197,2025-04-18,Je n'ai pas d'avis tranché sur le prix des données.,neutre,prix,3,False
+198,2025-12-17,"Jërëjëf pour le support téléphonique, très bon travail.",positif,service,5,False
+199,2025-07-21,Le portail en ligne est décevant.,négatif,application,1,False
+200,2025-07-14,L'application mobile est fiable ! Continuez ainsi.,positif,application,5,False
+201,2025-06-10,L'internet mobile s'est beaucoup amélioré. Bonne continuation.,positif,réseau,5,False
+202,2025-12-22,Le support téléphonique ne fonctionne pa depuis trois jours.,négatif,service,1,False
+203,2025-05-06,"Je ne recommande pas le retrait en agence ! Mais bravo pour le prix du forfait, vraiment au top.",négatif,livraison,2,True
+204,2025-12-21,L'accueil en boutique est décevant !,négatif,service,1,False
+205,2025-02-14,Le service client est rapide.,positif,service,5,False
+206,2025-04-15,"Jërëjëf pour le prix du forfait, très bon travail. Mais l'application mobile est nulle.",positif,prix,4,True
+207,2025-06-13,Le prix des données est excellent. Mais le support téléphonique n'est pas satisfaisant.,positif,prix,4,True
+208,2025-10-03,Le support téléphonique n'est pas mauvais du tout !,positif,service,4,False
+209,2025-01-05,L'application SahelCom est inacceptable.,négatif,application,2,False
+210,2025-01-04,"J'utilise SahelCom depuis deux mois, et le retrait en agence est correct.",neutre,livraison,3,False
+211,2025-06-19,"Le réseau est correct, sans plus.",neutre,réseau,3,False
+212,2025-09-24,Le prix des données est catastrophique ! Très mécontent.,négatif,prix,2,False
+213,2025-09-28,"Génial, le prix des données ne fonctionne plus depuis hier... bravo !",négatif,prix,1,False
+214,2025-01-28,La couverture s'est beaucoup améliorée.,positif,réseau,5,False
+215,2025-10-13,"Quelle arnaque, l'application SahelCom est une catastrophe.",négatif,application,1,False
+216,2025-12-11,"Quelle arnaque, l'accueil en boutique est une catastrophe.",négatif,service,2,False
+217,2025-03-14,Le portail en ligne s'est beaucoup amélioré.,positif,application,4,False
+218,2025-04-23,Je suis très déçu du prix des données.,négatif,prix,2,False
+219,2025-07-16,"Génial, le coût des appels ne fonctionne plus depuis hier... bravo !",négatif,prix,1,False
+220,2025-08-15,"L'application SahelCom est passable, ni bonne ni mauvaise.",neutre,application,3,False
+221,2025-08-05,"L'application SahelCom est nulle. Mais Jërëjëf pour l'accueil en boutique, très bon travail.",négatif,application,2,True
+222,2025-03-01,Je ne recommande pas la couverture. C'est la troisième fois.,négatif,réseau,1,False
+223,2025-05-26,La connexion est catastrophique. Mais je suis très satisfait du portail en ligne.,négatif,réseau,1,True
+224,2025-11-26,L'internet mobile est inacceptable. Je vais résilier mon abonnement.,négatif,réseau,1,False
+225,2025-03-12,Les tarifs se sont beaucoup améliorés.,positif,prix,4,False
+226,2025-06-26,Le réseau est catastrophique.,négatif,réseau,1,False
+227,2025-04-18,La livraison de la carte SIM n'est pas mauvaise du tout.,positif,livraison,4,False
+228,2025-02-28,"Bravo pour la connexion, vraiment au top. Bonne continuation.",positif,réseau,4,False
+229,2025-07-17,"Quelle arnaque, le coût des appels est une catastrophe.",négatif,prix,2,False
+230,2025-05-07,"Génial, le prix des données ne fonctionne plus depuis hier... bravo !",négatif,prix,2,False
+231,2025-10-03,Je suis très déçu des conseillers.,négatif,service,1,False
+232,2025-01-05,Les conseillers sont catastrophiques !,négatif,service,2,False
+233,2025-07-15,Je ne recommande pas l'internet mobile. Mais le service client s'est beaucoup amélioré.,négatif,réseau,2,True
+234,2025-01-25,Je n'ai pas d'avis tranché sur le retrait en agence.,neutre,livraison,3,False
+235,2025-01-26,Le retrait en agence est rapide.,positif,livraison,5,False
+236,2025-05-04,"Quelle arnaque, la connexion est une catastrophe.",négatif,réseau,1,False
+237,2025-05-21,"La couverture est passable, ni bonne ni mauvaise !",neutre,réseau,3,False
+238,2025-02-21,Je suis très déçu d'accueil en boutique. Je vais résilier mon abonnement.,négatif,service,2,False
+239,2025-02-12,"Honte à vous pour l'application SahelCom, vrémen nul. Personne ne répond.",négatif,application,1,False
+240,2025-07-02,L'application mobile ne fonctionne pas depuis trois jours. Je vais résilier mon abonnement.,négatif,application,1,False
+241,2025-02-06,Le prix des données n'est pa mauvais du tout. Bonne continuation.,positif,prix,5,False
+242,2025-11-02,Le prix des données est comme chez les autres opérateurs.,neutre,prix,3,False
+243,2025-02-01,Les tarifs se sont beaucoup améliorés. Je continue avec vous. Mais le délai d'activation ne fonctionne pas depuis trois jours.,positif,prix,5,True
+244,2025-04-10,Je suis très satisfait de la livraison de la carte SIM !,positif,livraison,5,False
+245,2025-09-21,"Jërëjëf pour le service client, très bon travail. Bonne continuation.",positif,service,4,False
+246,2025-12-19,Le support téléphonique est correct !,positif,service,5,False
+247,2025-01-21,"J'utilise SahelCom depuis deux mois, et l'accueil en boutique est correct.",neutre,service,3,False
+248,2025-07-20,Je suis tré satisfait du délai d'activation.,positif,livraison,4,False
+249,2025-08-21,Je n'ai pa d'avis tranché sur le prix des données.,neutre,prix,3,False
+250,2025-11-22,"Le réseau est passable, ni bon ni mauvais !",neutre,réseau,3,False
+251,2025-08-07,"Bravo pour l'application mobile, vraiment au top !",positif,application,4,False
+252,2025-08-12,Je ne recommande pas l'internet mobile !,négatif,réseau,1,False
+253,2025-06-04,Le support téléphonique n'est pa mauvais du tout.,positif,service,4,False
+254,2025-05-14,La connexion n'est pas mauvaise du tout. Bonne continuation.,positif,réseau,5,False
+255,2025-04-20,La couverture est décevante !,négatif,réseau,1,False
+256,2025-07-17,"Honte à vous pour la connexion, vraiment nul.",négatif,réseau,1,False
+257,2025-01-22,"Jërëjëf pour le portail en ligne, tré bon travail.",positif,application,4,False
+258,2025-09-01,L'application mobile n'est pas mauvaise du tout. Bonne continuation.,positif,application,4,False
+259,2025-12-11,Les tarifs sont excellents. Bonne continuation.,positif,prix,5,False
+260,2025-07-16,Le réseau est nul.,négatif,réseau,1,False
+261,2025-01-14,"Jërëjëf pour l'application mobile, très bon travail !",positif,application,4,False
+262,2025-03-22,Le retrait en agence n'est pas mauvais du tout ! Bonne continuation.,positif,livraison,5,False
+263,2025-06-21,"Le prix des données est correct, sans plus.",neutre,prix,3,False
+264,2025-08-25,Je suis très satisfait de la connexion !,positif,réseau,5,False
+265,2025-08-27,"Honte à vous pour les conseillers, vraiment nul. Personne ne répond.",négatif,service,1,False
+266,2025-02-05,Je ne recommande pas la couverture. Je vais résilier mon abonnement.,négatif,réseau,2,False
+267,2025-03-10,"La couverture est passable, ni bonne ni mauvaise.",neutre,réseau,3,False
+268,2025-01-26,Je suis très satisfait d'application mobile.,positif,application,5,False
+269,2025-02-20,"Quelle arnaque, le prix des données est une catastrophe. Très mécontent.",négatif,prix,2,False
+270,2025-04-10,Je suis très satisfait du service client. Merci !,positif,service,5,False
+271,2025-07-23,L'internet mobile ne fonctionne pas depuis trois jours !,négatif,réseau,2,False
+272,2025-03-06,L'application mobile ne fonctionne pas depuis trois jours !,négatif,application,2,False
+273,2025-08-22,"Le délai d'activation est fiable ! Continuez ainsi. Mais honte à vous pour le prix du forfait, vraiment nul.",positif,livraison,4,True
+274,2025-11-13,"Le prix des données s'est beaucoup amélioré. Continuez ainsi. Mais quelle arnaque, l'accueil en boutique est une catastrophe.",positif,prix,5,True
+275,2025-02-01,"Quelle arnaque, l'application mobile est une catastrophe ! Très mécontent.",négatif,application,1,False
+276,2025-06-15,"J'utilise SahelCom depuis deux mois, et la connexion est correcte.",neutre,réseau,3,False
+277,2025-08-08,L'accueil en boutique ne fonctionne pas depuis trois jours. C'est la troisième fois.,négatif,service,1,False
+278,2025-06-25,Le coût des appels est fiable ! Continuez ainsi.,positif,prix,4,False
+279,2025-02-09,La connexion n'est pas satisfaisante. Mais l'application mobile s'est beaucoup améliorée.,négatif,réseau,1,True
+280,2025-10-22,La livraison de la carte SIM ne fonctionne pas depuis trois jours ! Je vais résilier mon abonnement.,négatif,livraison,1,False
+281,2025-11-14,L'application SahelCom est excellente.,positif,application,4,False
+282,2025-12-18,Le délai d'activation s'est beaucoup amélioré. Merci !,positif,livraison,5,False
+283,2025-04-04,La couverture n'est pa mauvaise du tout.,positif,réseau,4,False
+284,2025-01-04,"La livraison de la carte SIM marche parfois, parfois non !",neutre,livraison,3,False
+285,2025-09-22,Je ne recommande pas la couverture !,négatif,réseau,1,False
+286,2025-08-20,Je n'ai pa d'avis tranché sur le retrait en agence !,neutre,livraison,3,False
+287,2025-09-10,Le prix des données est inacceptable.,négatif,prix,1,False
+288,2025-09-03,"Bravo pour l'application SahelCom, vraiment au top !",positif,application,4,False
+289,2025-08-04,Je suis très déçu d'accueil en boutique. Personne ne répond.,négatif,service,1,False
+290,2025-10-08,Le délai d'activation n'est pas mauvais du tout.,positif,livraison,5,False
+291,2025-03-24,"Jërëjëf pour l'application SahelCom, tré bon travail.",positif,application,4,False
+292,2025-02-12,Le prix du forfait est fiable.,positif,prix,5,False
+293,2025-03-08,"Le retrait en agence marche parfois, parfois non.",neutre,livraison,3,False
+294,2025-11-02,"J'utilise SahelCom depuis deux mois, et l'application SahelCom est correcte.",neutre,application,3,False
+295,2025-01-13,"Quelle arnaque, l'application mobile est une catastrophe ! C'est la troisième fois.",négatif,application,2,False
+296,2025-01-13,L'application mobile est comme chez les autres opérateurs.,neutre,application,3,False
+297,2025-01-22,L'application SahelCom n'est pas mauvaise du tout ! Mais le coût des appels ne fonctionne pas depuis trois jours.,positif,application,4,True
+298,2025-01-20,"Quelle arnaque, l'internet mobile est une catastrophe !",négatif,réseau,2,False
+299,2025-03-02,"Bravo pour le délai d'activation, vraiment au top.",positif,livraison,5,False
+300,2025-07-24,L'application SahelCom est inacceptable. Personne ne répond.,négatif,application,2,False
+301,2025-07-14,Le retrait en agence s'est beaucoup amélioré. Je continue avec vous.,positif,livraison,5,False
+302,2025-10-26,"Bravo pour le retrait en agence, vraiment au top.",positif,livraison,5,False
+303,2025-02-19,Les conseillers sont fiables.,positif,service,4,False
+304,2025-02-22,Je ne recommande pas l'application mobile !,négatif,application,1,False
+305,2025-10-03,Le coût des appels s'est beaucoup amélioré. Je continue avec vous.,positif,prix,5,False
+306,2025-01-26,Je n'ai pas d'avis tranché sur l'application mobile !,neutre,application,3,False
+307,2025-12-22,"Le portail en ligne est passable, ni bon ni mauvais.",neutre,application,3,False
+308,2025-06-25,Le portail en ligne ne fonctionne pas depuis trois jours.,négatif,application,1,False
+309,2025-05-10,Le réseau est correct.,positif,réseau,5,False
+310,2025-10-18,La connexion est rapide.,positif,réseau,5,False
+311,2025-11-07,Le service client n'est pas satisfaisant ! Je vais résilier mon abonnement.,négatif,service,1,False
+312,2025-12-08,L'accueil en boutique est rapide. Bonne continuation.,positif,service,5,False
+313,2025-05-26,Le support téléphonique est rapide.,positif,service,5,False
+314,2025-07-10,L'application SahelCom n'est pas satisfaisante !,négatif,application,2,False
+315,2025-11-24,"J'utilise SahelCom depuis deux mois, et le retrait en agence est correct.",neutre,livraison,3,False
+316,2025-02-20,"Génial, le portail en ligne ne fonctionne plus depuis hier... bravo !",négatif,application,2,False
+317,2025-08-26,"Génial, la livraison de la carte SIM ne fonctionne plus depuis hier... bravo !",négatif,livraison,1,False
+318,2025-10-16,"Le prix des données marche parfois, parfois non !",neutre,prix,3,False
+319,2025-09-19,Je suis très satisfait du portail en ligne !,positif,application,5,False
+320,2025-05-17,Le retrait en agence est fiable. Continuez ainsi.,positif,livraison,5,False
+321,2025-08-04,L'internet mobile est comme chez les autres opérateurs.,neutre,réseau,3,False
+322,2025-08-21,"La livraison de la carte SIM est passable, ni bonne ni mauvaise.",neutre,livraison,3,False
+323,2025-01-18,"Honte à vous pour la connexion, vraiment nul.",négatif,réseau,1,False
+324,2025-11-05,"La livraison de la carte SIM est passable, ni bonne ni mauvaise.",neutre,livraison,3,False
+325,2025-04-25,Je suis très satisfait d'accueil en boutique.,positif,service,4,False
+326,2025-02-02,Le coût des appels ne fonctionne pas depuis trois jours !,négatif,prix,2,False
+327,2025-10-27,Je suis très satisfait du réseau ! Continuez ainsi.,positif,réseau,5,False
+328,2025-03-28,"Honte à vous pour les tarifs, vraiment nul.",négatif,prix,2,False
+329,2025-01-06,Le service client s'est beaucoup amélioré.,positif,service,5,False
+330,2025-07-23,"Quelle arnaque, le service client est une catastrophe. C'est la troisième fois. Mais le retrait en agence s'est beaucoup amélioré.",négatif,service,2,True
+331,2025-10-16,Je suis très satisfait du prix du forfait. Je continue avec vous.,positif,prix,5,False
+332,2025-07-25,"Jërëjëf pour l'application SahelCom, très bon travail. Merci !",positif,application,4,False
+333,2025-07-11,"Jërëjëf pour le portail en ligne, très bon travail !",positif,application,5,False
+334,2025-09-20,Le réseau est fiable.,positif,réseau,5,False
+335,2025-07-10,Je suis très déçu du délai d'activation ! Mais l'application SahelCom s'est beaucoup améliorée.,négatif,livraison,1,True
+336,2025-06-18,Les tarifs sont comme chez les autres opérateurs.,neutre,prix,3,False
+337,2025-01-19,"Bravo pour l'application mobile, vraiment au top. Merci !",positif,application,5,False
+338,2025-05-16,"Bravo pour le retrait en agence, vraiment au top.",positif,livraison,4,False
+339,2025-12-06,L'application mobile s'est beaucoup améliorée.,positif,application,4,False
+340,2025-12-20,"J'utilise SahelCom depuis deux mois, et le retrait en agence est correct.",neutre,livraison,3,False
+341,2025-02-04,Le portail en ligne s'est beaucoup amélioré. Continuez ainsi.,positif,application,4,False
+342,2025-10-20,Je suis très satisfait du service client ! Continuez ainsi. Mais le coût des appels est catastrophique.,positif,service,5,True
+343,2025-02-14,"La livraison de la carte SIM est correcte, sans plus.",neutre,livraison,3,False
+344,2025-08-25,"Bravo pour le portail en ligne, vraiment au top. Je continue avec vous. Mais je suis très déçu des conseillers.",positif,application,4,True
+345,2025-02-02,Je suis très satisfait du portail en ligne. Merci !,positif,application,5,False
+346,2025-07-23,"Bravo pour les conseillers, vraiment au top.",positif,service,5,False
+347,2025-12-24,La connexion est correcte.,positif,réseau,5,False
+348,2025-01-27,L'internet mobile s'est beaucoup amélioré.,positif,réseau,5,False
+349,2025-01-11,Le service client s'est beaucoup amélioré.,positif,service,5,False
+350,2025-07-03,"Honte à vous pour le délai d'activation, vraiment nul. Personne ne répond.",négatif,livraison,1,False
+351,2025-09-25,Je suis très satisfait d'internet mobile !,positif,réseau,5,False
+352,2025-03-17,Je suis tré déçu d'internet mobile. Je vais résilier mon abonnement.,négatif,réseau,1,False
+353,2025-06-15,Le coût des appels n'est pas mauvais du tout !,positif,prix,5,False
+354,2025-07-20,Je n'ai pas d'avis tranché sur la connexion.,neutre,réseau,3,False
+355,2025-01-19,"Le coût des appels marche parfois, parfois non.",neutre,prix,3,False
+356,2025-04-26,"Quelle arnaque, le délai d'activation est une catastrophe.",négatif,livraison,1,False
+357,2025-10-09,"Jërëjëf pour la couverture, très bon travail.",positif,réseau,4,False
+358,2025-03-17,"J'utilise SahelCom depuis deux mois, et la couverture est correcte !",neutre,réseau,3,False
+359,2025-08-19,"Jërëjëf pour le support téléphonique, très bon travail. Bonne continuation.",positif,service,5,False
+360,2025-09-02,Je n'ai pas d'avis tranché sur la connexion.,neutre,réseau,3,False
+361,2025-05-19,Je suis très satisfait du retrait en agence !,positif,livraison,5,False
+362,2025-07-22,Je ne recommande pas le prix du forfait.,négatif,prix,1,False
+363,2025-06-13,L'accueil en boutique n'est pas satisfaisant !,négatif,service,1,False
+364,2025-03-04,Je suis très satisfait des tarifs. Bonne continuation.,positif,prix,5,False
+365,2025-05-12,"Le portail en ligne est passable, ni bon ni mauvais.",neutre,application,3,False
+366,2025-08-14,L'application mobile s'est beaucoup améliorée ! Merci !,positif,application,5,False
+367,2025-10-23,"Honte à vous pour le support téléphonique, vraiment nul. Très mécontent.",négatif,service,1,False
+368,2025-09-06,Le prix des données est trop cher pour la qualité proposée.,négatif,prix,1,False
+369,2025-07-17,Je n'ai pas d'avis tranché sur l'application mobile.,neutre,application,3,False
+370,2025-06-28,Je suis très satisfait d'internet mobile ! Continuez ainsi.,positif,réseau,5,False
+371,2025-01-19,"Quelle arnaque, l'accueil en boutique est une catastrophe.",négatif,service,1,False
+372,2025-06-26,"Honte à vous pour l'accueil en boutique, vraiment nul. Personne ne répond.",négatif,service,2,False
+373,2025-05-21,Je n'ai pas d'avis tranché sur le réseau.,neutre,réseau,3,False
+374,2025-02-16,Le portail en ligne est comme chez les autres opérateurs.,neutre,application,3,False
+375,2025-11-23,Je ne recommande pas le retrait en agence.,négatif,livraison,1,False
+376,2025-10-10,"Le retrait en agence marche parfois, parfois non.",neutre,livraison,3,False
+377,2025-06-06,Le coût des appels n'est pas satisfaisant !,négatif,prix,1,False
+378,2025-11-02,La livraison de la carte SIM s'est beaucoup améliorée.,positif,livraison,5,False
+379,2025-04-03,Je suis très satisfait du portail en ligne !,positif,application,5,False
+380,2025-09-04,La livraison de la carte SIM est rapide ! Je continue avec vous.,positif,livraison,5,False
+381,2025-10-01,"Bravo pour la connexion, vraiment au top.",positif,réseau,4,False
+382,2025-11-09,"La connexion est passable, ni bonne ni mauvaise !",neutre,réseau,3,False
+383,2025-12-15,"Le retrait en agence marche parfois, parfois non.",neutre,livraison,3,False
+384,2025-07-22,"Génial, les conseillers ne fonctionnent plus depuis hier... bravo !",négatif,service,2,False
+385,2025-02-02,"Quelle arnaque, les tarifs sont une catastrophe !",négatif,prix,1,False
+386,2025-07-07,"Quelle arnaque, la couverture est une catastrophe.",négatif,réseau,2,False
+387,2025-06-19,Je suis très déçu du retrait en agence. Mais les tarifs ne sont pas mauvais du tout.,négatif,livraison,1,True
+388,2025-12-26,"Bravo pour le portail en ligne, vraiment au top ! Continuez ainsi.",positif,application,5,False
+389,2025-07-28,Je suis très satisfait d'accueil en boutique !,positif,service,5,False
+390,2025-05-25,Je suis tré satisfait du servic client.,positif,service,4,False
+391,2025-02-20,"La couverture est passable, ni bonne ni mauvaise.",neutre,réseau,3,False
+392,2025-07-26,Je suis tré satisfait d'internet mobile !,positif,réseau,4,False
+393,2025-07-14,Je suis tré déçu des tarifs. Très mécontent.,négatif,prix,1,False
+394,2025-10-03,"Génial, le délai d'activation ne fonctionne plus depuis hier... bravo !",négatif,livraison,1,False
+395,2025-07-25,L'internet mobile n'est pas satisfaisant. C'est la troisième fois. Mais les conseillers ne sont pas mauvais du tout.,négatif,réseau,1,True
+396,2025-07-20,"Quelle arnaque, l'internet mobile est une catastrophe. Très mécontent. Mais Jërëjëf pour la livraison de la carte SIM, très bon travail.",négatif,réseau,1,True
+397,2025-10-28,"Jërëjëf pour le délai d'activation, très bon travail. Mais les tarifs sont inacceptables.",positif,livraison,4,True
+398,2025-03-09,Le retrait en agence est inacceptable ! Personne ne répond. Mais la couverture n'est pas mauvaise du tout.,négatif,livraison,1,True
+399,2025-11-16,"Le retrait en agence est correct, sans plus.",neutre,livraison,3,False
+400,2025-11-11,Le portail en ligne n'est pas satisfaisant !,négatif,application,1,False
+401,2025-10-02,Je suis tré satisfait du coût des appels !,positif,prix,5,False
+402,2025-12-15,"Les conseillers marchent parfois, parfois non.",neutre,service,3,False
+403,2025-06-11,L'accueil en boutique est comme chez les autres opérateurs.,neutre,service,3,False
+404,2025-07-27,"Quelle arnaque, le portail en ligne est une catastrophe.",négatif,application,1,False
+405,2025-12-02,Je ne recommande pas le délai d'activation.,négatif,livraison,1,False
+406,2025-02-02,Le prix des données est comme chez les autres opérateurs !,neutre,prix,3,False
+407,2025-09-17,Le portail en ligne est nul !,négatif,application,1,False
+408,2025-06-07,"Bravo pour le coût des appels, vrémen au top.",positif,prix,4,False
+409,2025-07-26,Le support téléphonique est correct. Bonne continuation.,positif,service,5,False
+410,2025-11-02,L'application mobile n'est pas satisfaisante. Mais le prix du forfait n'est pas mauvais du tout.,négatif,application,1,True
+411,2025-09-28,Je suis très déçu d'accueil en boutique. Je vais résilier mon abonnement.,négatif,service,1,False
+412,2025-08-14,"Génial, le coût des appels ne fonctionne plus depuis hier... bravo !",négatif,prix,1,False
+413,2025-04-15,Le prix des données est excellent ! Mais je suis très déçu de la livraison de la carte SIM.,positif,prix,5,True
+414,2025-07-27,"Honte à vous pour le portail en ligne, vraiment nul. C'est la troisième fois. Mais bravo pour la connexion, vraiment au top.",négatif,application,1,True
+415,2025-03-19,"Génial, le service client ne fonctionne plus depuis hier... bravo !",négatif,service,1,False
+416,2025-07-27,Je suis très satisfait d'accueil en boutique.,positif,service,4,False
+417,2025-05-02,Je suis tré satisfait de la couverture. Bonne continuation.,positif,réseau,4,False
+418,2025-04-25,"La couverture est passable, ni bonne ni mauvaise.",neutre,réseau,3,False
+419,2025-03-21,Le retrait en agence est comme chez les autres opérateurs.,neutre,livraison,3,False
